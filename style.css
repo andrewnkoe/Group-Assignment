@@ -1184,12 +1184,12 @@ p {
 }
 
 .hero-default-bg {
-  background-image: url('images/4.jpeg');
+  background-image: url('4.jpeg');
 }
 
 .hero-section-detail {
   min-height: 55vh;
-  background-image: url('images/4.jpeg');
+  background-image: url('4.jpeg');
 }
 
 .hero-content-wide {
